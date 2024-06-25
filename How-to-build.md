@@ -1,7 +1,7 @@
 ## Build frontend
 
 ```
-cd view
+cd web/static
 npm install
 npm run dev
 ```
@@ -11,13 +11,15 @@ npm run dev
 
 ```
 go mod tidy
+go mod vendor
 go run -tags dev . server
 ```
 
-## Run on hot reload
+## Run on hot reload with go 1.22+
 
 ```
 go mod tidy
-go get -u https://github.com/cosmtrek/air
+go mod vendor
+go install github.com/air-verse/air@latest
 air -c .air.toml
 ```
