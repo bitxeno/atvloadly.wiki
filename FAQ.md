@@ -1,5 +1,3 @@
-## FAQ
-
 1. How many apps can be installed with a free account?
 
 > Each free Apple ID can register up to 10 apps and activate up to 3 apps simultaneously. Installing more than 3 will cause previously installed apps to become unavailable.
