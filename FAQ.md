@@ -22,7 +22,7 @@
 
 > Please turn off the VPN, restart the AppleTV, re-enter pairing mode, make sure **[Tool]** can detect devices of the `_apple-pairable._tcp` type, and pair again.
 
-##
+## 
 
 1、免费帐号可以安装多少个应用
 
