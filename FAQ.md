@@ -21,3 +21,31 @@
 6. Unable to find AppleTV
 
 > Please turn off the VPN, restart the AppleTV, re-enter pairing mode, make sure **[Tool]** can detect devices of the `_apple-pairable._tcp` type, and pair again.
+
+##
+
+1、免费帐号可以安装多少个应用
+
+> 每个免费帐号最多注册 10 个 App，而且只能同时激活 3 个 App，安装超过 3 个后，会导致前面已安装的 App 变为不可用
+
+2、升级系统后安装失败
+
+> 升级系统后需要重新配对，一般新出的系统都不支持，建议关闭系统自动更新
+
+3、密码可以使用 App-specific password 吗，这样安全些
+
+> 目前不支持
+
+4、IPA 安装后闪退
+
+> 假如 IPA 需要 CloudKit 等权限，只有付费开发者帐号才能签名开通。atvloadly 侧载后会修改 IPA 的 `Bundle Identifier`，部分 IPA 也会限制导致闪退。
+
+5、没法收到 2FA 验证码
+
+> 可能触发了苹果的风控，建议新建个帐号再试下。苹果对部分地区登录也有限制，可以尝试在设置中添加代理再试下。
+
+6、找不到 AppleTV
+
+> 请关闭 VPN，并重启 AppleTV，重新进入配对模式，确保**[工具]**能发现`_apple-pairable._tcp`类型的设备，并重新配对连接。
+
+
