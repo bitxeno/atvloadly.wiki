@@ -5,7 +5,12 @@
 
 2. Unable to find AppleTV
 
-> Please turn off the VPN, restart the AppleTV, re-enter pairing mode, make sure **[Tool]** can detect devices of the `_apple-pairable._tcp` type, and pair again.
+
+> 1. Please turn off the VPN, restart the AppleTV, re-enter pairing mode, make sure **[Tool]** can detect devices of the `_remotepairing-manual-pairing._tcp` type, and pair again.
+> 
+> 2. Try restart `avahi-deamon` service
+>
+> 3. Try using `privileged: true` in your docker-compose.yml or `--privileged` in your docker run command instead of `--security-opt seccomp:unconfined`.
 
 3. Failed to log in to Apple account
 
@@ -32,7 +37,11 @@
 
 2、找不到 AppleTV
 
-> 请关闭 VPN，并重启 AppleTV，重新进入配对模式，确保在[**工具**]菜单中能发现`_apple-pairable._tcp`类型的设备，并重新配对连接
+> 1. 请关闭 VPN，并重启 AppleTV，重新进入配对模式，确保在[**工具**]菜单中能发现 `_remotepairing-manual-pairing._tcp` 类型的设备，并重新配对连接
+>
+> 2. 尝试重启 `avahi-deamon` 服务
+>
+> 3. 可以尝试在 docker-compose.yml 中使用 `privileged: true` 或在 docker run 命令中使用 `--privileged` 替代 `--security-opt seccomp:unconfined`。
 
 3、登陆苹果帐号失败
 
