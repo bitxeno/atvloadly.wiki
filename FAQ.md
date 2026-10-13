@@ -14,7 +14,7 @@
 
 ### 3. Failed to log in to Apple account
 
-> This may have triggered Apple's risk control. Apple has login restrictions for certain regions. You can try adding a proxy in the settings. Alternatively, try creating a new account.
+> This may have triggered Apple's risk control. Apple has login restrictions for certain regions. Alternatively, try creating a new account.
 
 ### 4. IPA crashes after installation
 
@@ -45,7 +45,7 @@
 
 ### 3、登陆苹果帐号失败
 
-> 可能触发了苹果的风控，苹果对部分地区登录有限制，可以尝试在设置中添加代理试下。或者新建个帐号再试下。
+> 可能触发了苹果的风控，苹果对部分地区登录有限制。或者新建个帐号再试下。
 
 ### 4、IPA 安装后闪退
 
